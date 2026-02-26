@@ -1,0 +1,341 @@
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #eaeded;
+        margin: 0;
+    }
+
+    /* HEADER */
+    .cart-header {
+        background: #131921;
+        color: white;
+        padding: 18px 30px;
+    }
+
+        .cart-header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+    /* LAYOUT */
+    .cart-container {
+        max-width: 1200px;
+        margin: 30px auto;
+        display: grid;
+        grid-template-columns: 3fr 1.2fr;
+        gap: 25px;
+        padding: 0 20px;
+    }
+
+    /* CART ITEMS */
+    .cart-items {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cart-item {
+        background: white;
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    /* LEFT SIDE */
+    .cart-left {
+        display: flex;
+        gap: 20px;
+    }
+
+        .cart-left img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+    /* DETAILS */
+    .cart-details h3 {
+        margin: 0 0 8px;
+        font-size: 18px;
+    }
+
+    .stock {
+        color: #007600;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    /* ACTIONS */
+    .cart-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .cart-actions select {
+            padding: 5px;
+        }
+
+    .delete-btn {
+        background: none;
+        border: none;
+        color: #007185;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+        .delete-btn:hover {
+            text-decoration: underline;
+            color: #c45500;
+        }
+
+    /* PRICE RIGHT SIDE */
+    .cart-price {
+        font-size: 18px;
+        font-weight: bold;
+        color: #B12704;
+    }
+
+    /* SUMMARY BOX */
+    .cart-summary {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        height: fit-content;
+    }
+
+        .cart-summary h2 {
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .cart-summary p {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+            font-size: 15px;
+        }
+
+    /* AMAZON STYLE BUTTON */
+    #cartbtn {
+        width: 100%;
+        padding: 12px;
+        background: #FFD814;
+        border: 1px solid #FCD200;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+        #cartbtn:hover {
+            background: #F7CA00;
+        }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .cart-container {
+            grid-template-columns: 1fr;
+        }
+
+        .cart-item {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .cart-left {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cart-price {
+            text-align: center;
+        }
+    }
+
+
+    /* HEADER AMAZON STYLE */
+    .cart-header {
+        background: #131921;
+        color: white;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-link {
+        color: white;
+        text-decoration: none;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+        .logo-link:hover {
+            text-decoration: underline;
+        }
+
+    .home-link {
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        background: rgba(255,255,255,0.15);
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+        .home-link:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+
+    /* Page Background */
+    body {
+        background-color: #f4f6f9;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Profile Header Container */
+    .profile-header {
+        max-width: 1000px;
+        margin: 40px auto 20px auto;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        padding: 30px 40px;
+        border-radius: 12px;
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Profile Info */
+    .profile-info h2 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .profile-info p {
+        margin-top: 8px;
+        font-size: 14px;
+        opacity: 0.9;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .profile-header {
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .profile-info h2 {
+            font-size: 22px;
+        }
+    }
+
+    .coupon-section {
+        margin-top: 15px;
+        display: flex;
+        gap: 10px;
+    }
+
+        .coupon-section input {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .coupon-section button {
+            padding: 8px 14px;
+            background: #007600;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+            .coupon-section button:hover {
+                background: #005c00;
+            }
+
+    .coupon-message {
+        margin-top: 10px;
+        font-size: 14px;
+        color: green;
+    }
+
+@media (max-width: 992px) {
+
+    .cart-container {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .cart-left img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .cart-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        order: -1;
+    }
+
+    .coupon-section {
+        flex-direction: column;
+    }
+
+        .coupon-section button {
+            width: 100%;
+        }
+}
+
+@media (max-width: 480px) {
+
+    .cart-left img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .cart-details h3 {
+        font-size: 16px;
+    }
+
+    .cart-price {
+        font-size: 16px;
+    }
+
+    #cartbtn {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .profile-header {
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .profile-info h2 {
+        font-size: 20px;
+    }
+}

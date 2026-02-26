@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "My Orders";
+}
+@using System.Security.Claims
+@section Styles {
+    <link rel="stylesheet" href="~/css/profile.css" />
+}
+
+<div class="profile-wrapper">
+
+    <div class="profile-card">
+        <div class="profile-avatar">
+            @User.Identity?.Name?.Substring(0, 1).ToUpper()
+        </div>
+        <div class="profile-info">  
+            <h2>@User.Identity?.Name</h2>
+            <p>@User.FindFirst(ClaimTypes.Email)?.Value</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Your Orders</h2>
+
+    <div id="ordersContainer"></div>
+
+</div>
+
+@section Scripts {
+    <script src="~/js/profile.js"></script>
+}   

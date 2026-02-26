@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MomsGarden.Web\\MomsGarden.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\MomGarden.API\\MomGarden.API\\MomGarden.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

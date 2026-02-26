@@ -1,0 +1,187 @@
+﻿body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f3;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #111;
+}
+
+#ordersTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+    #ordersTable thead {
+        background-color: #f7f7f7;
+    }
+
+    #ordersTable th {
+        text-align: left;
+        padding: 14px;
+        font-size: 14px;
+        border-bottom: 2px solid #e7e7e7;
+        color: #555;
+    }
+
+    #ordersTable td {
+        padding: 14px;
+        border-bottom: 1px solid #eee;
+        font-size: 14px;
+        color: #111;
+    }
+
+    #ordersTable tr:hover {
+        background-color: #fafafa;
+    }
+
+/* Status Badge */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Status Colors */
+.status-Pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-Processing {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-Shipped {
+    background-color: #e2e3ff;
+    color: #383d41;
+}
+
+.status-Delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-Cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Dropdown */
+select {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+    select:focus {
+        outline: none;
+        border-color: #ff9900;
+        box-shadow: 0 0 3px rgba(255, 153, 0, 0.5);
+    }
+
+/* Update animation */
+.updated {
+    animation: flash 0.6s ease-in-out;
+}
+
+@keyframes flash {
+    0% {
+        background-color: #fff8e1;
+    }
+
+    100% {
+        background-color: transparent;
+    }
+}
+
+
+/* Top Bar */
+.top-bar {
+    margin-bottom: 15px;
+}
+
+/* Back Button - Amazon Style */
+.back-btn {
+    background-color: #FFD814;
+    border: 1px solid #FCD200;
+    color: #111;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .back-btn:hover {
+        background-color: #F7CA00;
+    }
+
+    .back-btn:active {
+        transform: scale(0.98);
+    }
+
+
+@media (max-width: 992px) {
+
+    body {
+        padding: 15px;
+    }
+
+    #ordersTable th,
+    #ordersTable td {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #ordersTable {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .back-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    #ordersTable th,
+    #ordersTable td {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .status-badge {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    select {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+}

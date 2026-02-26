@@ -1,0 +1,185 @@
+﻿@model MomsGarden.Web.Models.ContactViewModel
+
+@{
+        ViewData["Title"] = "Mom's Garden";
+    }
+
+    @section Styles {
+        <link rel="stylesheet" href="~/css/style.css" />
+    }
+
+    <!-- Header -->
+    <div class="head">
+        <div class="logo">
+            <img src="~/images/logo.jpg" alt="Mom's Garden Logo" />
+            <h1>Mom's Garden</h1>
+        </div>
+
+        <nav class="nav-bar" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#bg-sec">Home</a></li>
+                <li><a href="#stock">Plants</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                @* <li>
+                    <a asp-controller="Cart" asp-action="Index" class="cart-link">
+                        🛒 <span id="cart-count">0</span>
+                    </a>
+                </li> *@
+ 
+
+    @if (User.Identity.IsAuthenticated)
+
+            {
+
+                <li>
+                    <a asp-controller="Cart" asp-action="Index" class="cart-link">
+                        🛒 <span id="cart-count">0</span>
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a asp-controller="Home"
+                       asp-action="Profile"
+                       class="custom-profile">
+                        👤 My Profile
+                    </a>
+                </li>
+        <li class="nav-item">
+            <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                        <button type="submit" class="nav-link btn btn-link custom-logout-btn">
+                            Logout
+                        </button>
+            </form>
+        </li>
+    }
+    else
+    {
+                    <li class="nav-item">
+                    <a class="custom-login-btn"
+                       asp-controller="Account"
+                       asp-action="Login">
+                        Login
+                    </a>
+                    </li>
+    }
+
+
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <section id="bg-sec">
+            <div class="bg-sec">
+                <h1>
+                    Bring nature home with<br />
+                    Mom's lovingly grown plants.
+                </h1>
+                <p>Discover a wide variety of plants to brighten your space.</p>
+
+                <a asp-controller="Plants" asp-action="Index">
+                    <button type="button" id="browse">Browse Plants</button>
+                </a>
+            </div>
+        </section>
+
+        <!-- STOCK -->
+        <div id="stock" class="stock">
+            <h1>Our Plant Collection</h1>
+            <div class="plants" id="plantContainer">
+                <!-- plants will come from API -->
+            </div>
+
+           
+        </div>
+
+        <!-- CONTACT -->
+        
+
+
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <p>We’d love to hear from you. Please fill out the form below.</p>
+
+      
+        <div id="formMessage"></div>
+        <div class="info">
+            <form asp-controller="Home"
+                  asp-action="Contact"
+                  method="post"
+                  id="contactForm">
+
+                <div>
+                    <label asp-for="Name"></label>
+                    <input asp-for="Name" required />
+                </div>
+
+                <div>
+                    <label asp-for="Email"></label>
+                    <input asp-for="Email" type="email" required />
+                </div>
+
+                <div>
+                    <label asp-for="Phone"></label>
+                    <input asp-for="Phone" />
+                </div>
+
+                <div>
+                    <label asp-for="Message"></label>
+                    <textarea asp-for="Message" required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>About Mom’s Garden</h2>
+                    <p>Mom’s Garden is a small home-based plant business lovingly managed by my mother.</p>
+                    <p>We provide indoor plants, outdoor plants, pots, and plant care guidance.</p>
+                    <button class="about-btn">Know More</button>
+                </div>
+
+                <div class="video-box">
+                    <iframe src="https://www.youtube.com/embed/_btLlX7UzH8" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Mom's Garden | All Rights Reserved</p>
+    </footer>
+
+
+
+
+
+    @section Scripts {
+
+    <script>
+        const isLoggedIn = @(User.Identity.IsAuthenticated.ToString().ToLower());
+    </script>
+
+        <script src="~/js/script.js"></script>
+ 
+    
+    }

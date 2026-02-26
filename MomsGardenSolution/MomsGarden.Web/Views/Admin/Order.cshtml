@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Orders";
+}
+
+<link href="~/css/admin-order.css" rel="stylesheet" />
+<div class="top-bar">
+    <button class="back-btn" onclick="goToDashboard()">← Back to Dashboard</button>
+</div>
+
+<h2>All Orders</h2>
+
+<table id="ordersTable">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Change Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Orders will load here using JavaScript -->
+    </tbody>
+</table>
+
+<script src="~/js/admin-order.js"></script>

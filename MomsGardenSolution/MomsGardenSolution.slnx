@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MomGarden.API/MomGarden.API/MomGarden.API.csproj" />
+  <Project Path="MomsGarden.Web/MomsGarden.Web.csproj" />
+  <Project Path="MomsGardenApiTest/MomsGardenApiTest.csproj" Id="ad3d2f97-0658-447a-8fa5-95d68d1ca536" />
+</Solution>

@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Contact Messages";
+}
+
+<link rel="stylesheet" href="~/css/message.css" />
+
+<div class="contacts-container">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <a href="/Admin/Dashboard" class="back-btn">← Back to Dashboard</a>
+        <h2>Contact Messages</h2>
+    </div>
+
+    <!-- Table -->
+    <div class="table-wrapper">
+        <table id="contactsTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Message</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will load here -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="~/js/message.js"></script>

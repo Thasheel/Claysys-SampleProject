@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\repositories\\plantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\repositories\\plantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\repositories\\iplantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\repositories\\iplantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\models\\plant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\models\\plant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\controllers\\plantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\controllers\\plantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\wwwroot\\images\\variegatedmonstera.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\wwwroot\\images\\variegatedmonstera.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\wwwroot\\images\\greenpothos.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\wwwroot\\images\\greenpothos.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\wwwroot\\images\\goldenpthos.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\wwwroot\\images\\goldenpthos.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\momgarden.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\momgarden.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|c:\\users\\sonu\\source\\repos\\momgarden.api\\momgarden.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1CEAE63-91F7-7B73-5A31-166427C4EB81}|MomGarden.API\\MomGarden.API.csproj|solutionrelative:momgarden.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MomGarden.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\appsettings.json",
+              "RelativeToolTip": "MomGarden.API\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T05:34:35.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\WeatherForecast.cs",
+              "RelativeToolTip": "MomGarden.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T05:34:33.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MomGarden.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:50:46.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Repositories\\PlantRepository.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Repositories\\PlantRepository.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Repositories\\PlantRepository.cs",
+              "RelativeToolTip": "MomGarden.API\\Repositories\\PlantRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:48:59.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPlantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Repositories\\IPlantRepository.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Repositories\\IPlantRepository.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Repositories\\IPlantRepository.cs",
+              "RelativeToolTip": "MomGarden.API\\Repositories\\IPlantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:48:10.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "goldenpthos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\goldenpthos.jpg",
+              "RelativeDocumentMoniker": "MomGarden.API\\wwwroot\\images\\goldenpthos.jpg",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\goldenpthos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "RelativeToolTip": "MomGarden.API\\wwwroot\\images\\goldenpthos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-02-10T18:01:27.859Z",
+              "EditorCaption": " - Bitmap [4000x6000, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlantsController.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Controllers\\PlantsController.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Controllers\\PlantsController.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Controllers\\PlantsController.cs",
+              "RelativeToolTip": "MomGarden.API\\Controllers\\PlantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:15:04.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Program.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Program.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Program.cs",
+              "RelativeToolTip": "MomGarden.API\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:50:09.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Plant.cs",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Models\\Plant.cs",
+              "RelativeDocumentMoniker": "MomGarden.API\\Models\\Plant.cs",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\Models\\Plant.cs",
+              "RelativeToolTip": "MomGarden.API\\Models\\Plant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:15:16.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "variegatedmonstera.jpg - Bitmap [3876x3264, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\variegatedmonstera.jpg",
+              "RelativeDocumentMoniker": "MomGarden.API\\wwwroot\\images\\variegatedmonstera.jpg",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\variegatedmonstera.jpg - Bitmap [3876x3264, 24 bit, JPG]",
+              "RelativeToolTip": "MomGarden.API\\wwwroot\\images\\variegatedmonstera.jpg - Bitmap [3876x3264, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-02-10T18:27:14.631Z",
+              "EditorCaption": " - Bitmap [3876x3264, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GreenPothos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\GreenPothos.jpg",
+              "RelativeDocumentMoniker": "MomGarden.API\\wwwroot\\images\\GreenPothos.jpg",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\wwwroot\\images\\GreenPothos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "RelativeToolTip": "MomGarden.API\\wwwroot\\images\\GreenPothos.jpg - Bitmap [4000x6000, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-02-10T18:06:14.348Z",
+              "EditorCaption": " - Bitmap [4000x6000, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MomGarden.API.csproj",
+              "DocumentMoniker": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\MomGarden.API.csproj",
+              "RelativeDocumentMoniker": "MomGarden.API\\MomGarden.API.csproj",
+              "ToolTip": "C:\\Users\\sonu\\source\\repos\\MomGarden.API\\MomGarden.API\\MomGarden.API.csproj",
+              "RelativeToolTip": "MomGarden.API\\MomGarden.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T11:47:25.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

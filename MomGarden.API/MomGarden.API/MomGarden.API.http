@@ -1,0 +1,6 @@
+@MomGarden.API_HostAddress = http://localhost:5134
+
+GET {{MomGarden.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

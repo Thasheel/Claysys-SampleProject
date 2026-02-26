@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Coupon Management";
+}
+
+<div class="admin-container">
+
+    <div class="top-bar">
+        <h2>Coupon Management</h2>
+        <a href="/Admin/Dashboard" class="back-btn">← Back to Dashboard</a>
+    </div>
+
+    <!-- Create Coupon -->
+    <div class="coupon-form">
+        <h3>Create Coupon</h3>
+
+        <input type="hidden" id="couponId" />
+
+        <input type="text" id="code" placeholder="Coupon Code" />
+        <input type="number" id="discount" placeholder="Discount %" />
+        <input type="date" id="expiry" />
+
+        <label>
+            <input type="checkbox" id="active" />
+            Active
+        </label>
+
+        <button onclick="saveCoupon()">Save Coupon</button>
+        <button onclick="clearForm()" class="secondary-btn">Clear</button>
+    </div>
+
+    <!-- Coupon Table -->
+    <table class="coupon-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Code</th>
+                <th>Discount %</th>
+                <th>Expiry</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="couponTableBody">
+        </tbody>
+    </table>
+
+</div>
+
+<script src="~/js/coupon.js"></script>
+<link rel="stylesheet" href="~/css/coupon.css" />
